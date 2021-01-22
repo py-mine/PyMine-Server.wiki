@@ -1,6 +1,6 @@
 # <img src="https://i.imgur.com/hXiemtm.png" height=25> PyMine
 
-*The fastest, easiest to use, Python-based Minecraft Server!*
+*The fastest, easiest to use, Python-based Minecraft Server!<sup>1</sup>*
 <br>
 # Table of Contents
 1. [Example](#example)
