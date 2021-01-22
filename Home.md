@@ -5,6 +5,7 @@
 # Table of Contents
 1. [About](#what-is-pymine)
 2. [Contributing](#how-can-i-help)
+3. [Usage](https://github.com/py-mine/PyMine/wiki/Usage)
 
 <!---![emerald spinning](https://cdn.discordapp.com/emojis/783838348695437353.gif?v=1)-->
 
