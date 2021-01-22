@@ -6,7 +6,7 @@
 1. [About](#what-is-pymine)
 2. [Contributing](#how-can-i-help)
 
-# ![emerald spinning](https://cdn.discordapp.com/emojis/783838348695437353.gif?v=1)
+<!---![emerald spinning](https://cdn.discordapp.com/emojis/783838348695437353.gif?v=1)-->
 
 ## What is PyMine?
 - PyMine is a Minecraft server software based around Python and asyncio, kinda like Paper or Bukkit/Spigot.
