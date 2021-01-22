@@ -17,5 +17,5 @@
 - PyMine also aims to be faster than the vanilla Minecraft server software, which is a difficult goal but one we think is possible!
 
 ## How can I help?
-- To become an official developer, you must have experience in async Python, networking, etc... Ping us in #chat!
+- To become an official developer, you must have experience in async Python, networking, etc... head over to the [Discord](https://discord.gg/eeyEcwR9EM) and ping us in #chat!
 - Otherwise, feel free to fork the official repository, create issues, or create a PR!
