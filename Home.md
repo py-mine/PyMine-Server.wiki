@@ -19,3 +19,5 @@
 ## How can I help?
 - To become an official developer, you must have experience in async Python, networking, etc... head over to the [Discord](https://discord.gg/eeyEcwR9EM) and ping us in #chat!
 - Otherwise, feel free to fork the official repository, create issues, or create a PR!(Make sure you check out the [CONTRIBUTING.md](https://github.com/py-mine/PyMine/blob/main/CONTRIBUTING.md)!)
+<br><br>
+<sup>1. *Hopefully once its done.*</sup>
