@@ -7,7 +7,7 @@ Directions for installation and (what a surprise) usage.
 - Next, install the required Python packages via pip (`python3 -m pip install -r requirements.txt`)
 
 ### Windows
-Sucks to be you huh
+idk
 
 ## Starting the server
 - To run the server, you should run `__main__` from the [root directory](https://github.com/py-mine/PyMine/tree/main/pymine), like `python3 pymine`
