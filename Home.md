@@ -6,6 +6,7 @@
 - [About](#what-is-pymine)
 - [Contributing](#how-can-i-help)
 - [Usage](https://github.com/py-mine/PyMine/wiki/Usage)
+- [Plugin API](https://github.com/py-mine/PyMine/wiki/Plugin-Development)
 
 <!---![emerald spinning](https://cdn.discordapp.com/emojis/783838348695437353.gif?v=1)-->
 
