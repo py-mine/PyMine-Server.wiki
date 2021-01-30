@@ -4,10 +4,11 @@
 ## Plugin Structure
 
 #### Folder Structure
-- plugins _[folder]_
-  - my_plugin _[folder]_
+- `plugins` [folder]
+  - `my_plugin` [folder]
     - `__init__.py` - contains necessary setup/teardown coroutines and other plugin code, can import other files, is required.
-    - `plugin.yml` - contains information necessary to load the plugin properly,  is required 
+    - `plugin.yml` - contains information necessary to load the plugin properly, is required.
+    - `requirements.txt` - contains all dependencies for the plugin. These are installed automatically and updated every startup.
     - any other files / folders the plugin needs
 
 
